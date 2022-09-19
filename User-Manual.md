@@ -7,3 +7,18 @@
 * Introduction
 * Input Files
 * Features
+
+## Introduction
+
+## Input files
+
+### Phylogenetic Tree
+
+### SNP Table
+
+### Metadata for samples
+
+### Annotation File
+
+### GO-Term Files
+
