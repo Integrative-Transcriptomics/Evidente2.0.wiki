@@ -1,5 +1,3 @@
-## Input files
-
 In this section we describe the input files of evidente. 
 
 ### Phylogenetic Tree (required)
