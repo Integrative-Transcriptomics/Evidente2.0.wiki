@@ -7,6 +7,7 @@ Optional files are:
 * An annotation file (GFF file)
 * A GO Annotation file (CSV/TSV)
 
+All excerpts of the files originate from the toy example preloaded in Evidente.  
 
 ***
 
