@@ -7,6 +7,9 @@ Optional files are:
 * An annotation file (GFF file)
 * A GO Annotation file (CSV/TSV)
 
+
+***
+
 ### Phylogenetic Tree (required)
 
 Any phylogenetic tree in a Newick format can be provided as input. It is important that the file describes the distances between the nodes of the phylogenetic tree. 
