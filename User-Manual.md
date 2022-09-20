@@ -27,13 +27,25 @@ Any phylogenetic tree in a Newick format can be provided as input. It is importa
 
 A SNP table is a summary of multiple VCF files as a CSV/TSV format. Such a table can be produced using [MUSIAL](https://github.com/Integrative-Transcriptomics/MUSIAL), but any other tool that delivers the correct output would work. The first column of a SNP table indicates the position of a SNP. The second column (REF) indicates the allele of the reference genome at the given position. All other columns have as a header the name of the samples and indicate the presence of a SNP at the given position. Any base (A/C/T/G) indicates a presence of a SNP, while a dot (".") states that the sample contains the reference allele at that position. Evidente is also able to visualize unresolved bases (N). 
 
+<img width="698" alt="image" src="https://user-images.githubusercontent.com/29492782/191242463-21c72ef5-5796-45e7-92d2-a03d935eba05.png">
+
+
 ### Metadata for samples (optional)
 
 The metadata table is an optional input CSV or TSV file for Evidente. For a correct parsing of the data, the metadata table should be structured as following. The first row should start with a title "Information" and followed by the name of the metadata available. The second column should start with the title "Type" and should contain for each metadata the corresponding category of data. For this classification, we have decided to use the data types presented by Munzner (2014). Hence each metadata should be categorized into Categorical, Ordinal or Numerical. 
 
 <img width="383" alt="image" src="https://user-images.githubusercontent.com/29492782/191227958-e989e711-2662-4738-b6a7-ae33dc83b670.png">
 
-### Annotation File (optional, but required for an enrichment analysis)
+### Annotation File as GFF file (optional, but required for an enrichment analysis)
+
+An annotation file that includes the "locus tag" for each gene in the 9th column. This locus tag is then used for the linkage of the GO-data. 
+
+<img width="441" alt="image" src="https://user-images.githubusercontent.com/29492782/191244120-324a137f-97a7-40ba-aa24-31cd9f444d20.png">
 
 ### GO-Term Files (optional, but required for an enrichment analysis)
+
+A simple tabular file, where 
+
+<img width="141" alt="image" src="https://user-images.githubusercontent.com/29492782/191242724-fb98ff5d-2bc9-4500-b457-c6347a190c62.png">
+
 
