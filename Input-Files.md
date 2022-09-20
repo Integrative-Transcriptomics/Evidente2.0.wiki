@@ -32,7 +32,7 @@ The metadata table is an optional input CSV or TSV file for Evidente. For a corr
 
 An annotation file that includes the "locus tag" for each gene in the 9th column. This locus tag is then used for the linkage of the GO-data. 
 
-<img width="441" alt="image" src="https://user-images.githubusercontent.com/29492782/191244120-324a137f-97a7-40ba-aa24-31cd9f444d20.png">
+<img width="435" alt="image" src="https://user-images.githubusercontent.com/29492782/191246667-28ddc34b-7705-404d-a35f-9a7a0bec639a.png">
 
 ### GO-Term Files (optional, but required for an enrichment analysis)
 
