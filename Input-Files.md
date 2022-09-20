@@ -1,4 +1,11 @@
 In this section we describe the input files of evidente. 
+The main input of Evidente consists of: 
+* A phylogenetic tree in a Newick format 
+* A SNP table
+Optional files are: 
+* A metadata table (CSV/TSV)
+* An annotation file (GFF file)
+* A GO Annotation file (CSV/TSV)
 
 ### Phylogenetic Tree (required)
 
