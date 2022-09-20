@@ -44,7 +44,7 @@ An annotation file that includes the "locus tag" for each gene in the 9th column
 
 ### GO-Term Files (optional, but required for an enrichment analysis)
 
-A simple tabular file, where 
+A simple tabular file, where the first column corresponds to the locus tag of a gene, and the second column corresponds to one of the corresponding GO-term. If a gene is linked to many GO-terms, many entries can be created for each gene/locus_tag.
 
 <img width="141" alt="image" src="https://user-images.githubusercontent.com/29492782/191242724-fb98ff5d-2bc9-4500-b457-c6347a190c62.png">
 
