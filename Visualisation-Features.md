@@ -11,9 +11,11 @@ All types of data have a default color scale, that can be modified at will. This
 
 ![SNPVIz_change_color](https://user-images.githubusercontent.com/29492782/191264972-a6c566ad-1563-4cda-871f-dc91e7716ed4.gif)
 
-
-
 ### Visualizing SNPs from one Clade
+
+The user has the possibility of linking the phylogenetic tree and the SNP data by selecting one internal node of the tree and list all SNPs found within the tree. Here two lists are created for supporting and non-supporting SNPs: one showing SNPs that are present in all leaves of the clade, and one showing SNPs present only in a subset of the nodes. 
+
+![SNPViz_Clades](https://user-images.githubusercontent.com/29492782/191267123-e1ab4cfd-fe9f-4222-9a08-5a44aecdc1a8.gif)
 
 ## Visualizing SNPs of a Clade
 
