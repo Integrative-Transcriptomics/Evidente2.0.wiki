@@ -1,5 +1,5 @@
 * [Introduction](https://github.com/Integrative-Transcriptomics/Evidente2.0/wiki/)
 * [Input Files](https://github.com/Integrative-Transcriptomics/Evidente2.0/wiki/Input-Files)
-* CLASSICO: SNP Classification 
+* [CLASSICO: SNP Classification](https://github.com/Integrative-Transcriptomics/Evidente2.0/wiki/CLASSICO:-SNP-classification) 
 * [Visualization Features](https://github.com/Integrative-Transcriptomics/Evidente2.0/wiki/Visualisation-Features)
-* GO-enrichment analysis
+* [Enrichment analysis](https://github.com/Integrative-Transcriptomics/Evidente2.0/wiki/Clade-Statistics)
