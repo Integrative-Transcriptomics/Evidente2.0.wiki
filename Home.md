@@ -2,11 +2,6 @@
 
 # Evidente - a visual analytics tool for data enrichment in SNP Based phylogenetic trees
 
-## Outline
-
-* Introduction
-* Input Files
-* Features
 
 ## Introduction
 A common practice in the analysis of pathogens and their strains is using single nucleotide polymorphisms (SNPs) to reconstruct their evolutionary history. However, genome-wide SNP-based phylogenetic trees are rarely analyzed without any further information. Including the underlying SNP data together with further metadata on the respective samples in the exploration process can facilitate linking the genomic and phenotypic properties of the samples.
