@@ -26,9 +26,9 @@ As an interactive visual analytics tool, Evidente allows the user to zoom in (vi
 
 ![Zooming_Panning](https://user-images.githubusercontent.com/29492782/191271438-e9c85325-a964-45d1-af12-a1b6043e6f07.gif)
 
-## From Cladogram to Dendrogram
+## From Dendrogram to Cladogram
 
-Evidente allows the user to visualize the phylogenetic tree 
+Evidente allows the user to visualize the phylogenetic tree as a dendrogram a dendrogram \added{(i.e., a tree visualization that includes the branch lengths in the visualization)}, the user can interactively visualize the data as a cladogram\added{, a visualization of the tree that focuses only in the descendent-ancestor relationship without including distances}. 
 
 ![Dendrogramm](https://user-images.githubusercontent.com/29492782/191271482-bbca95d9-b9af-46e0-ae31-15a1531df26f.gif)
 
