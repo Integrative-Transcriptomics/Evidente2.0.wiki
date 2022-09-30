@@ -12,3 +12,4 @@ On this User Manual we introduce the different features of Evidente.
 
 ## TL;DR
 
+Evidente visualizes a phylogenetic tree, its SNP-data and further metadata. The SNP data is also classified wrt. to their distribution within the phylogenetic tree. 
