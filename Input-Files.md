@@ -1,6 +1,6 @@
 ## TL;DR
 
-Evidente requires two files, a phylogenetic tree (Newick format) and a SNP table (TSV/CSV file that summarises VCF files)
+Evidente requires two files, a phylogenetic tree (Newick format) and a SNP table (TSV/CSV file that summarises VCF files). Evidente can be used to visualize metadata ( in a TSV/CSV file), and can take an annotation file (GFF file) and GO-terms as an input for an enrichment analysis.
 
 
 -------
