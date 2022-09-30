@@ -9,3 +9,5 @@ There are two ways of running an enrichment analysis.
 ![image](https://user-images.githubusercontent.com/29492782/191477149-1e671525-d6fa-48d3-8abe-ca46a894e482.png)
 
 2. **By running an automatic analysis**: For this, the user should go to the menu "Statistical Analysis" to find clades with enriched GO-terms. Only clades with at least one supporting SNP are tested. Each clade is then tested as explained in Point 1. 
+
+The results are visualized in a pop-modal. Here, the user is able to select an enriched GO-term and visualize the SNPs that are found within genes associated with the term. Furthermore, a list of enriched GO-terms with p-values can be downloaded as a CSV file. 
