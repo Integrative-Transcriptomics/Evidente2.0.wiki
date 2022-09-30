@@ -15,20 +15,27 @@ The legends for categorical and ordinal data are draggable, if the legend cannot
 
 ### Visualizing SNPs from one Clade
 
-The user has the possibility of linking the phylogenetic tree and the SNP data by selecting one internal node of the tree and list all SNPs found within the tree. Here two lists are created for supporting and non-supporting SNPs: one showing SNPs that are present in all leaves of the clade, and one showing SNPs present only in a subset of the nodes. 
+The user has the possibility of linking the phylogenetic tree and the SNP data by selecting one internal node of the tree and list all SNPs found within the tree. Here two lists are created for supporting and non-supporting SNPs: one showing SNPs that are present in all leaves of the clade, and one showing SNPs present only in a subset of the nodes. The user visualize all SNPs from each list, or select individual SNPs for their visualization. 
 
 ![SNPViz_Clades](https://user-images.githubusercontent.com/29492782/191270885-08b4388b-17b3-4382-84f3-abd24caae5d1.gif)
 
 
 ## Zooming and Panning
 
-As an interactive visual analytics tool, Evidente allows the user to zoom in (via a scroll interaction) and pan (via dragging) the visualisations. The vertical axis is synchronised across all components to maintain the alignment. For the horizontal zooming (ctrl + scrolling) and panning (ctrl + panning), is independent for each component. 
+As an interactive visual analytics tool, Evidente allows the user to zoom in (via a scroll interaction) and pan (via dragging) the visualisations. The vertical axis is synchronised across all components to maintain the alignment. The horizontal zooming (ctrl + scrolling) and panning (ctrl + panning) is independent for each component. 
 
 ![Zooming_Panning](https://user-images.githubusercontent.com/29492782/191271438-e9c85325-a964-45d1-af12-a1b6043e6f07.gif)
 
+The user can use the button "Reset zoom" to return the visualization to its original state. 
+
+![image](https://user-images.githubusercontent.com/29492782/193219875-5ff52cff-1f95-4cd9-a2f2-8e7581208328.png)
+ 
+
 ## From Dendrogram to Cladogram
 
-Evidente allows the user to visualize the phylogenetic tree as a dendrogram a dendrogram \added{(i.e., a tree visualization that includes the branch lengths in the visualization)}, the user can interactively visualize the data as a cladogram\added{, a visualization of the tree that focuses only in the descendent-ancestor relationship without including distances}. 
+Evidente allows the user to visualize the phylogenetic tree as a dendrogram a dendrogram (i.e., a tree visualization that includes the branch lengths in the visualization), the user can interactively visualize the data as a cladogram, a visualization of the tree that focuses only in the descendent-ancestor relationship without including distances. 
+
+This is done by clicking on the root node of the phylogenetic tree and selecting the option "Show as cladogram/dendrogram". 
 
 ![Dendrogramm](https://user-images.githubusercontent.com/29492782/191271482-bbca95d9-b9af-46e0-ae31-15a1531df26f.gif)
 
