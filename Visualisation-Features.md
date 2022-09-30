@@ -11,7 +11,7 @@ All types of data have a default color scale, that can be modified at will. This
 
 ![SNPVIz_change_color](https://user-images.githubusercontent.com/29492782/191264972-a6c566ad-1563-4cda-871f-dc91e7716ed4.gif)
 
-The legends for categorical and ordinal data are draggable, if too many categories are found for each column. If a specific column contains too many categories, a pop-up window is shown instead of each coloured box. 
+The legends for categorical and ordinal data are draggable, if the legend cannot show all categories in the available space. If a specific column contains more than 12 categories, the legend is not shown directly but a pop-up window. This provides the user a better interface to interact with each coloured element.  
 
 ### Visualizing SNPs from one Clade
 
