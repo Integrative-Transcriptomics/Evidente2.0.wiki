@@ -2,7 +2,7 @@
 
 ### By node depth
 Evidente allows users to aggregate by their node depth (the distance of the node to the root node). This method can be accessed by clicking on the root node and selecting the option to 'Collapse nodes by their depth'. This will open a pop-up window with a slider to select the depth. Pressing the button 'Select Nodes' will select the nodes of the chosen depth and highlight them. Pressing the button 'Save Changes' will aggregate the selected nodes.
-![image](https://user-images.githubusercontent.com/29492782/193220894-71cdea7e-a1ec-4441-b7a4-50f182a27421.png)
+
 
 ### By SNP content
 To aggregate nodes by their SNP content, users can click the button 'Choose a threshold' provided in the menu 'Filter nodes by SNP content'. A pop-up window will open which allows users to select a value with a slider. Pressing the button 'Select Nodes' will select the nodes of the chosen depth and highlight them. Pressing the button 'Save Changes' will aggregate the selected nodes.
